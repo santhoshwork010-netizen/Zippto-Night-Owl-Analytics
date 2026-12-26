@@ -1,7 +1,20 @@
 import streamlit as st
+import base64
+from pathlib import Path
 
 
 def apply_dashboard_styles() -> None:
+
+    image_path = (
+        Path(__file__).resolve().parent
+        / "static"
+        / "night_owl_full.png"
+    )
+
+    owl_base64 = base64.b64encode(
+        image_path.read_bytes()
+    ).decode("utf-8")
+
     st.html(
         """
         <style>
@@ -183,5 +196,8 @@ def apply_dashboard_styles() -> None:
             }
         }
         </style>
-        """
+        """.replace(
+            "/app/static/night_owl_full.png",
+            f"data:image/png;base64,{owl_base64}"
+        )
     )
