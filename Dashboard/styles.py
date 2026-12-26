@@ -89,7 +89,7 @@ def apply_dashboard_styles() -> None:
         }
 
         .st-key-dashboard_hero::before {
-            background-image: url(background-image: url("/app/static/night_owl_full.png"););
+            background-image: url("/app/static/night_owl_full.png");
             background-position: center;
             background-repeat: no-repeat;
             background-size: contain;
