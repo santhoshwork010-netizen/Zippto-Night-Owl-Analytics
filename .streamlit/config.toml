@@ -1,5 +1,3 @@
-[server]
-enableStaticServing = true
 [theme]
 base = "dark"
 primaryColor = "#A78BFA"
@@ -9,51 +7,10 @@ textColor = "#F4F7FB"
 linkColor = "#C4B5FD"
 borderColor = "#2A3448"
 baseFontSize = 14
-baseFontWeight = 400
 font = "sans-serif"
-headingFont = "sans-serif"
-metricValueFontSize = "1.8rem"
-metricValueFontWeight = 650
-headingFontSizes = ["30px", "22px", "18px", "16px", "14px", "12px"]
-headingFontWeights = [700, 650, 600, 600, 500, 500]
 baseRadius = "0.95rem"
 buttonRadius = "0.75rem"
+metricValueFontSize = "1.8rem"
+metricValueFontWeight = 700
 showWidgetBorder = true
-showSidebarBorder = true
-paddingTop = "1.1rem"
-paddingBottom = "2.5rem"
-chartCategoricalColors = [
-    "#58A6FF",
-    "#B39AE8",
-    "#4CC9B0",
-    "#F0A365",
-    "#E77DB1",
-    "#62A9EA",
-]
-chartSequentialColors = [
-    "#181833",
-    "#24244B",
-    "#303064",
-    "#3B3B7C",
-    "#484893",
-    "#5656AA",
-    "#6666BF",
-    "#7979D1",
-    "#9595E0",
-    "#B8B8F1",
-]
-dataframeBorderColor = "#263248"
-dataframeHeaderBackgroundColor = "#111A2A"
-dataframeHeaderTextColor = "#C3CBD9"
-
-[theme.sidebar]
-backgroundColor = "#10192A"
-secondaryBackgroundColor = "#18243A"
-textColor = "#F0F3F8"
-codeTextColor = "#F0F3F8"
-borderColor = "#26354D"
-primaryColor = "#A59CFF"
-linkColor = "#C2BAFF"
-
-[server]
-enableStaticServing = true
+chartCategoricalColors = ["#58A6FF", "#B49AE8", "#2DD4BF", "#FBBF24", "#F87171"]
